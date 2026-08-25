@@ -1,0 +1,15 @@
+{
+  "name": "carewithshare",
+  "version": "1.0.0",
+  "description": "CareWithShare - decentralized charity crowdfunding on Kaia",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:testnet": "hardhat run deploy/deploy.js --network kaiaTestnet",
+    "deploy:mainnet": "hardhat run deploy/deploy.js --network kaiaMainnet"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0"
+  }
+}
