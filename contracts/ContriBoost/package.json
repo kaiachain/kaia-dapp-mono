@@ -9,8 +9,8 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
-    "hardhat": "^2.22.3"
+    "@nomicfoundation/hardhat-toolbox": "^7.0.0",
+    "hardhat": "^2.30.0"
   },
   "dependencies": {
     "@klaytn/contracts": "^1.0.6",
